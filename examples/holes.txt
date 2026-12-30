@@ -1,0 +1,9 @@
+alloc A 128
+alloc B 32
+alloc C 80
+alloc D 32
+free A
+free C
+alloc E 72
+alloc F 224
+alloc G 120

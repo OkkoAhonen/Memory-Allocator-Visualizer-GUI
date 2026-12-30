@@ -1,0 +1,8 @@
+alloc A 160
+alloc B 192
+alloc C 160
+free A
+free C
+alloc D 256
+free B
+alloc E 512
